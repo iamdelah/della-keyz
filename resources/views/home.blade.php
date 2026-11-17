@@ -89,28 +89,6 @@
 
     </div>
 
-    <div class="container about-highlights">
-
-        <div class="highlight-card">
-            <span>01</span>
-            <h3>Web Development</h3>
-            <p>Building functional and user-focused digital experiences.</p>
-        </div>
-
-        <div class="highlight-card">
-            <span>02</span>
-            <h3>ICT Support</h3>
-            <p>Technical troubleshooting and helping users solve problems.</p>
-        </div>
-
-        <div class="highlight-card">
-            <span>03</span>
-            <h3>Cybersecurity</h3>
-            <p>Exploring security practices and building technical awareness.</p>
-        </div>
-
-    </div>
-
 </section>
 
 <section class="skills-section" id="skills">
