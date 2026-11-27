@@ -703,6 +703,16 @@ footer {
     margin-top: 12px;
 }
 
+.project-card .visual-text h3,
+.project-card .project-info h3 {
+    font-family: 'Sora', 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+.project-card .visual-text h3 {
+    color: #FFFFFF;
+}
+
 .visual-symbol {
     position: absolute;
     right: 30px;
@@ -1733,6 +1743,10 @@ body,
 
 :root[data-theme="light"] .project-card {
     background: #FFFFFF;
+}
+
+:root[data-theme="light"] .project-card .project-info h3 {
+    color: #0F172A;
 }
 
 /* Footer */
